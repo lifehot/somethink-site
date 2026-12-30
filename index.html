@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>有点东西 Somethink</title>
+  <meta name="description" content="聚焦消费与生活世界的每日商业洞察，关注中国消费创新、全球品牌、零售与创意广告。">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #f8f6ef;
+      color: #1c1b17;
+      font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main {
+      width: min(86%, 1320px);
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 55% 45%;
+      align-content: center;
+      align-items: center;
+      padding: 3rem 0;
+    }
+    h1 { margin: 0; font-size: min(9.5vw, 146px); letter-spacing: -.06em; line-height: 1.08 }
+    span { display: block; font-size: .84em; letter-spacing: -.065em }
+    p { margin: 3rem 0 0; font-size: clamp(17px, 1.7vw, 27px); line-height: 1.6 }
+    p + p { margin-top: .45rem; font-size: clamp(14px, 1.22vw, 19px); color: #59574e; text-wrap: balance }
+    svg { width: 100%; display: block }
+    @media (max-width: 800px) {
+      main { grid-template-columns: 100%; gap: 6svh; width: min(86%, 480px) }
+      h1 { font-size: min(17vw, 96px) }
+      svg { width: min(80%, 36svh); justify-self: center; grid-row: 1 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div>
+      <h1>有点东西<span lang="en">Somethink</span></h1>
+      <p>聚焦消费与生活世界的每日商业洞察</p>
+      <p>关注中国消费创新、全球品牌、零售与创意广告。</p>
+    </div>
+    <svg aria-hidden="true" viewBox="-250 -250 500 500">
+      <circle r="167" fill="#ff582c"/>
+      <g fill="none" stroke="#1c1b17" stroke-width="2.5" transform="rotate(-36)">
+        <ellipse id="ring" rx="242" ry="86"/>
+        <use href="#ring" transform="rotate(12)"/>
+        <use href="#ring" transform="rotate(24)"/>
+        <use href="#ring" transform="rotate(36)"/>
+        <use href="#ring" transform="rotate(48)"/>
+        <use href="#ring" transform="rotate(60)"/>
+        <circle cx="242" r="16" fill="#1c1b17"/>
+      </g>
+    </svg>
+  </main>
+</body>
+</html>
