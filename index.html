@@ -5,56 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>有点东西 Somethink</title>
   <meta name="description" content="聚焦消费与生活世界的每日商业洞察，关注中国消费创新、全球品牌、零售与创意广告。">
+  <link rel="canonical" href="https://somethink.space/">
+  <meta property="og:title" content="有点东西 Somethink">
+  <meta property="og:description" content="聚焦消费与生活世界的每日商业洞察，关注中国消费创新、全球品牌、零售与创意广告。">
+  <meta property="og:url" content="https://somethink.space/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128' fill='none'%3E%3Cpath fill='%23111111' d='M 89.58 14 C 96.61 14 102.97 14 108.49 19.51 C 114 25.03 114 31.39 114 38.42 L 114 89.58 C 114 96.61 114 102.97 108.49 108.49 C 102.97 114 96.61 114 89.58 114 L 38.42 114 C 31.39 114 25.03 114 19.51 108.49 C 14 102.97 14 96.61 14 89.58 L 14 77.5 L 83.871 76.28 A 18.4511 18.4511 0 1 0 82.583 39.406 L 14 43 L 14 38.42 C 14 31.39 14 25.03 19.51 19.51 C 25.03 14 31.39 14 38.42 14 Z'/%3E%3Cpath fill='%23111111' d='M 39.81 54.9 A 6.5 6.5 0 0 1 52.8 54.34 L 53.19 63.33 A 6.5 6.5 0 0 1 40.2 63.89 Z'/%3E%3Cpath fill='%23111111' d='M 66.28 53.37 A 6 6 0 0 1 78.27 52.85 L 78.72 63.04 A 6 6 0 0 1 66.73 63.56 Z'/%3E%3C/svg%3E">
   <style>
     * { box-sizing: border-box }
     body {
       margin: 0;
-      background: #f8f6ef;
-      color: #1c1b17;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 5vw;
+      display: grid;
+      place-items: center;
+      background: #F8F6F1;
+      color: #2B1C14;
       font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     main {
-      width: min(86%, 1320px);
-      min-height: 100vh;
-      min-height: 100svh;
-      margin: auto;
-      display: grid;
-      grid-template-columns: 55% 45%;
-      align-content: center;
-      align-items: center;
-      padding: 3rem 0;
+      width: min(100%, 1240px);
+      padding: 0 min(6vw, 84px);
+      background: #FFFEFA;
+      border-block: 3px solid #442617;
     }
-    h1 { margin: 0; font-size: min(9.5vw, 146px); letter-spacing: -.06em; line-height: 1.08 }
-    span { display: block; font-size: .84em; letter-spacing: -.065em }
-    p { margin: 3rem 0 0; font-size: clamp(17px, 1.7vw, 27px); line-height: 1.6 }
-    p + p { margin-top: .45rem; font-size: clamp(14px, 1.22vw, 19px); color: #59574e; text-wrap: balance }
-    svg { width: 100%; display: block }
-    @media (max-width: 800px) {
-      main { grid-template-columns: 100%; gap: 6svh; width: min(86%, 480px) }
-      h1 { font-size: min(17vw, 96px) }
-      svg { width: min(80%, 36svh); justify-self: center; grid-row: 1 }
+    .masthead {
+      display: grid;
+      grid-template-columns: 60% 40%;
+      align-items: center;
+      padding-block: min(7vw, 104px);
+    }
+    svg { display: block; width: 100%; grid-area: 1 / 2 }
+    h1, p { margin: 0 }
+    h1 { font-size: min(8.4vw, 119px); letter-spacing: -.05em; line-height: 1.08 }
+    h1 span { display: block; font-size: .83em; letter-spacing: -.065em }
+    h1 + p { margin-top: min(4vw, 50px); font-size: clamp(17px, 1.7vw, 25px); line-height: 1.6 }
+    .masthead p + p {
+      margin-top: .4rem;
+      font-size: clamp(14px, 1.25vw, 18px);
+      color: #442617;
+      line-height: 1.65;
+      word-break: keep-all;
+      text-wrap: balance;
+    }
+    footer {
+      display: flex;
+      align-items: baseline;
+      gap: 1.25rem;
+      padding-block: 1.6rem;
+      border-top: 1px solid #442617;
+      font-size: 1rem;
+    }
+    strong { color: #86411F; letter-spacing: .04em }
+    small { margin-left: auto; color: #442617 }
+    @media (max-width: 760px) {
+      main { max-width: 500px; padding-inline: 4vw; text-align: center }
+      .masthead { grid-template-columns: 100%; gap: 2rem; padding-block: clamp(2rem, 6svh, 4rem) }
+      svg { grid-area: 1 / 1; width: min(45vw, 24svh, 185px); justify-self: center }
+      h1 { font-size: min(15vw, 84px) }
+      h1 + p { margin-top: 2rem; font-size: min(5vw, 17px) }
+      footer { flex-wrap: wrap; justify-content: center; gap: .5rem 1rem; padding-block: 1.25rem }
+      small { width: 100%; margin: 0 }
     }
   </style>
 </head>
 <body>
   <main>
-    <div>
-      <h1>有点东西<span lang="en">Somethink</span></h1>
-      <p>聚焦消费与生活世界的每日商业洞察</p>
-      <p>关注中国消费创新、全球品牌、零售与创意广告。</p>
+    <div class="masthead">
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+        <path fill="#111111" d="M 89.58 14 C 96.61 14 102.97 14 108.49 19.51 C 114 25.03 114 31.39 114 38.42 L 114 89.58 C 114 96.61 114 102.97 108.49 108.49 C 102.97 114 96.61 114 89.58 114 L 38.42 114 C 31.39 114 25.03 114 19.51 108.49 C 14 102.97 14 96.61 14 89.58 L 14 77.5 L 83.871 76.28 A 18.4511 18.4511 0 1 0 82.583 39.406 L 14 43 L 14 38.42 C 14 31.39 14 25.03 19.51 19.51 C 25.03 14 31.39 14 38.42 14 Z"/>
+        <path fill="#111111" d="M 39.81 54.9 A 6.5 6.5 0 0 1 52.8 54.34 L 53.19 63.33 A 6.5 6.5 0 0 1 40.2 63.89 Z"/>
+        <path fill="#111111" d="M 66.28 53.37 A 6 6 0 0 1 78.27 52.85 L 78.72 63.04 A 6 6 0 0 1 66.73 63.56 Z"/>
+      </svg>
+      <div>
+        <h1>有点东西<span lang="en">Somethink</span></h1>
+        <p>聚焦消费与生活世界的每日商业洞察</p>
+        <p>关注中国消费创新、全球品牌、零售与创意广告。</p>
+      </div>
     </div>
-    <svg aria-hidden="true" viewBox="-250 -250 500 500">
-      <circle r="167" fill="#ff582c"/>
-      <g fill="none" stroke="#1c1b17" stroke-width="2.5" transform="rotate(-36)">
-        <ellipse id="ring" rx="242" ry="86"/>
-        <use href="#ring" transform="rotate(12)"/>
-        <use href="#ring" transform="rotate(24)"/>
-        <use href="#ring" transform="rotate(36)"/>
-        <use href="#ring" transform="rotate(48)"/>
-        <use href="#ring" transform="rotate(60)"/>
-        <circle cx="242" r="16" fill="#1c1b17"/>
-      </g>
-    </svg>
+    <footer>
+      <strong lang="en">Issue #1</strong>
+      <span>创刊号即将发布</span>
+      <small>东八区（UTC+8）</small>
+    </footer>
   </main>
 </body>
 </html>
