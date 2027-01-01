@@ -1,6 +1,10 @@
 {
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "path": "editions/2027-01-02.html"
+    },
     {
       "date": "2027-01-01",
       "path": "editions/2027-01-01.html"
