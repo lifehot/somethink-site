@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "somethink.space"
 HOME = f"https://{DOMAIN}/"
 EXCLUDE = {".git", "scripts/verify-site.py", ".github/workflows/verify-site.yml"}
-FIRST_EDITION = "2026-12-31"
+FIRST_EDITION = "2027-01-01"
 DATE = r"\d{4}-\d{2}-\d{2}"
 ARCHIVE_LINK = r"\beditions\\?/"  # JSON may escape the slash.
 DATE_FIELD = r"""\b(?:editionDate|issueDate)\b["']?\s*\]?\s*[:=]\s*["'`]?\s*"""
